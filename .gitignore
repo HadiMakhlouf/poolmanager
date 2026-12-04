@@ -1,0 +1,13 @@
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs y temporales
+*.log
+error_log
+*.zip
+
+# Si prefieres separar credenciales reales en el futuro:
+config/credenciales.local.php
